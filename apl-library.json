@@ -1,20 +1,20 @@
 {
-  "name": "ufolib2",
-  "package": "ufoLib2",
-  "version": "1.0.0",
-  "title": "مكتبة ufolib2 — مكتبة ufoLib2 للغة APL للغة APL",
-  "description": "مكتبة ufoLib2 للغة APL. كلمات عربية للغة APL تلف حزمة ufoLib2.",
-  "entry": "ufolib2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ufoLib2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ufolib2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ufolib2"
+ "name": "ufolib2",
+ "package": "ufoLib2",
+ "version": "1.0.0",
+ "title": "مكتبة ufolib2 للغة APL",
+ "description": "مكتبة ufoLib2 للغة APL. كلمات عربية للغة APL تلف حزمة ufoLib2.",
+ "entry": "ufolib2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ufoLib2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ufolib2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ufolib2"
 }
