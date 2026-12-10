@@ -3,7 +3,7 @@
  "package": "ufoLib2",
  "version": "1.0.0",
  "title": "مكتبة ufolib2 للغة APL",
- "description": "مكتبة ufoLib2 للغة APL. كلمات عربية للغة APL تلف حزمة ufoLib2.",
+ "description": "معالجة ملفات خطوط UFO بأسماء عربية: الحروف والمراسي.",
  "entry": "ufolib2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
