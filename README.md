@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ufolib2 للغة APL
 
 مكتبة ufoLib2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ufoLib2`.
